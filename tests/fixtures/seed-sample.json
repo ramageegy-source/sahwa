@@ -1,0 +1,270 @@
+{
+ "app": "sahwa",
+ "schemaVersion": 1,
+ "exportedAt": null,
+ "deviceId": "seed",
+ "seen": {
+  "seed": 1
+ },
+ "stores": {
+  "settings": [
+   {
+    "id": "set:body",
+    "createdAt": 0,
+    "updatedAt": 1,
+    "deviceId": "seed",
+    "deletedAt": null,
+    "age": 30,
+    "sex": "male",
+    "weightKg": 80,
+    "heightCm": 180,
+    "activity": "moderate",
+    "fts": {
+     "age": [
+      1,
+      "seed"
+     ],
+     "sex": [
+      1,
+      "seed"
+     ],
+     "weightKg": [
+      1,
+      "seed"
+     ],
+     "heightCm": [
+      1,
+      "seed"
+     ],
+     "activity": [
+      1,
+      "seed"
+     ]
+    }
+   }
+  ],
+  "goals": [
+   {
+    "id": "seed-goal-f6e25be65efc",
+    "createdAt": 0,
+    "updatedAt": 1,
+    "deviceId": "seed",
+    "deletedAt": null,
+    "title": "هدف تجريبي بالأرقام",
+    "trackId": "track:medicine",
+    "cycleId": "cycle:2027-1",
+    "type": "number",
+    "unit": "سؤال",
+    "startValue": 0,
+    "current": 0,
+    "target": 600,
+    "fts": {
+     "title": [
+      1,
+      "seed"
+     ],
+     "trackId": [
+      1,
+      "seed"
+     ],
+     "cycleId": [
+      1,
+      "seed"
+     ],
+     "type": [
+      1,
+      "seed"
+     ],
+     "unit": [
+      1,
+      "seed"
+     ],
+     "startValue": [
+      1,
+      "seed"
+     ],
+     "current": [
+      1,
+      "seed"
+     ],
+     "target": [
+      1,
+      "seed"
+     ]
+    }
+   },
+   {
+    "id": "seed-goal-e69a07678018",
+    "createdAt": 1,
+    "updatedAt": 1,
+    "deviceId": "seed",
+    "deletedAt": null,
+    "title": "هدف تجريبي بالمحطات",
+    "trackId": "track:project",
+    "cycleId": "cycle:2027-1",
+    "type": "milestones",
+    "milestones": [
+     {
+      "id": "seed-ms-a6efd1566b8a",
+      "title": "محطة أ",
+      "done": false
+     },
+     {
+      "id": "seed-ms-1790dfca9a67",
+      "title": "محطة ب",
+      "done": false
+     }
+    ],
+    "fts": {
+     "title": [
+      1,
+      "seed"
+     ],
+     "trackId": [
+      1,
+      "seed"
+     ],
+     "cycleId": [
+      1,
+      "seed"
+     ],
+     "type": [
+      1,
+      "seed"
+     ],
+     "milestones": [
+      1,
+      "seed"
+     ]
+    }
+   }
+  ],
+  "tasks": [
+   {
+    "id": "seed-task-707a8e3f7fe1",
+    "createdAt": 0,
+    "updatedAt": 1,
+    "deviceId": "seed",
+    "deletedAt": null,
+    "title": "مهمة تجريبية اليوم",
+    "trackId": "track:medicine",
+    "energy": "high",
+    "heavy": false,
+    "estMin": 60,
+    "column": "focus",
+    "plannedDayKey": "2027-01-05",
+    "rolledFrom": [],
+    "fts": {
+     "title": [
+      1,
+      "seed"
+     ],
+     "trackId": [
+      1,
+      "seed"
+     ],
+     "energy": [
+      1,
+      "seed"
+     ],
+     "heavy": [
+      1,
+      "seed"
+     ],
+     "estMin": [
+      1,
+      "seed"
+     ],
+     "column": [
+      1,
+      "seed"
+     ],
+     "plannedDayKey": [
+      1,
+      "seed"
+     ],
+     "rolledFrom": [
+      1,
+      "seed"
+     ]
+    }
+   },
+   {
+    "id": "seed-task-c24301491ae8",
+    "createdAt": 1,
+    "updatedAt": 1,
+    "deviceId": "seed",
+    "deletedAt": null,
+    "title": "مهمة تجريبية جاهزة",
+    "trackId": "track:family",
+    "energy": "low",
+    "heavy": false,
+    "estMin": null,
+    "column": "ready",
+    "plannedDayKey": null,
+    "rolledFrom": [],
+    "fts": {
+     "title": [
+      1,
+      "seed"
+     ],
+     "trackId": [
+      1,
+      "seed"
+     ],
+     "energy": [
+      1,
+      "seed"
+     ],
+     "heavy": [
+      1,
+      "seed"
+     ],
+     "estMin": [
+      1,
+      "seed"
+     ],
+     "column": [
+      1,
+      "seed"
+     ],
+     "plannedDayKey": [
+      1,
+      "seed"
+     ],
+     "rolledFrom": [
+      1,
+      "seed"
+     ]
+    }
+   }
+  ],
+  "shifts": [
+   {
+    "id": "shift:2027-01-12",
+    "createdAt": 0,
+    "updatedAt": 1,
+    "deviceId": "seed",
+    "deletedAt": null,
+    "dayKey": "2027-01-12",
+    "startMin": 480,
+    "durationMin": 1440,
+    "fts": {
+     "dayKey": [
+      1,
+      "seed"
+     ],
+     "startMin": [
+      1,
+      "seed"
+     ],
+     "durationMin": [
+      1,
+      "seed"
+     ]
+    }
+   }
+  ],
+  "seasons": []
+ }
+}

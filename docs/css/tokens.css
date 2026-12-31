@@ -1,0 +1,66 @@
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 400; font-display: swap; src: url('../fonts/IBMPlexSansArabic-400-arabic.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 500; font-display: swap; src: url('../fonts/IBMPlexSansArabic-500-arabic.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 600; font-display: swap; src: url('../fonts/IBMPlexSansArabic-600-arabic.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 700; font-display: swap; src: url('../fonts/IBMPlexSansArabic-700-arabic.woff2') format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+2010, U+FB50-FDFF, U+FE70-FEFC; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 400; font-display: swap; src: url('../fonts/IBMPlexSansArabic-400-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+2212; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 500; font-display: swap; src: url('../fonts/IBMPlexSansArabic-500-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+2212; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 600; font-display: swap; src: url('../fonts/IBMPlexSansArabic-600-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+2212; }
+@font-face { font-family: 'IBM Plex Sans Arabic'; font-weight: 700; font-display: swap; src: url('../fonts/IBMPlexSansArabic-700-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+2013-2014, U+2018-201E, U+2022, U+2026, U+2039-203A, U+2212; }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 400; font-display: swap; src: url('../fonts/JetBrainsMono-400-latin.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-weight: 600; font-display: swap; src: url('../fonts/JetBrainsMono-600-latin.woff2') format('woff2'); }
+
+/* داكن */
+:root {
+  color-scheme: dark;
+  --bg: #090B10;
+  --card: #12161F;
+  --raised: #1A202C;
+  --line: #262E3D;
+  --text: #F8FAFC;
+  --muted: #94A3B8;
+  --gold: #D4AF37;
+  --cyan: #38BDF8;
+  --alert: #FB923C;
+  --c-medicine: #A78BFA;
+  --c-project: #2DD4BF;
+  --c-body: #F472B6;
+  --c-family: #A3E635;
+  --c-content: #E879F9;
+  --c-writing: #D6A77A;
+  --c-management: #8FA8FF;
+}
+/* نهاية داكن */
+
+/* نهاري */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #F7F9FC;
+  --card: #FFFFFF;
+  --raised: #EEF2F7;
+  --line: #DCE3EC;
+  --text: #0F172A;
+  --muted: #475569;
+  --gold: #7A5C0A;
+  --cyan: #0369A1;
+  --alert: #B93C0A;
+  --c-medicine: #6D28D9;
+  --c-project: #0F766E;
+  --c-body: #BE185D;
+  --c-family: #446E0D;
+  --c-content: #A21CAF;
+  --c-writing: #8A4B16;
+  --c-management: #3B4FC4;
+}
+/* نهاية نهاري */
+
+:root {
+  --font: 'IBM Plex Sans Arabic', 'Noto Sans Arabic', 'Segoe UI', Tahoma, system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'Roboto Mono', ui-monospace, 'Courier New', monospace;
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --radius: 16px;
+  --radius-s: 10px;
+  --tap: 44px;
+  --bar: 64px;
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-t: env(safe-area-inset-top, 0px);
+}

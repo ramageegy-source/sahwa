@@ -1,0 +1,12 @@
+{
+  "goals": [
+    { "title": "هدف تجريبي بالأرقام", "track": "medicine", "cycle": 1, "unit": "سؤال", "target": 600 },
+    { "title": "هدف تجريبي بالمحطات", "track": "project", "cycle": 1, "milestones": ["محطة أ", "محطة ب"] }
+  ],
+  "tasks": [
+    { "title": "مهمة تجريبية اليوم", "track": "medicine", "energy": "high", "estMin": 60, "day": "2027-01-05" },
+    { "title": "مهمة تجريبية جاهزة", "track": "family", "energy": "low" }
+  ],
+  "shifts": ["2027-01-12"],
+  "body": { "age": 30, "sex": "male", "weightKg": 80, "heightCm": 180, "activity": "moderate" }
+}

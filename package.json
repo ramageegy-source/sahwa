@@ -1,0 +1,11 @@
+{
+  "name": "sahwa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/unit/*.test.js\"",
+    "test:browser": "node tests/e2e/run-runner.mjs",
+    "test:e2e": "node tests/e2e/acceptance.mjs",
+    "serve": "node tools/serve.mjs"
+  }
+}

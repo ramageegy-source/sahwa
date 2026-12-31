@@ -1,0 +1,13 @@
+{
+  "app": "sahwa",
+  "deviceId": "old-phone",
+  "stores": {
+    "tasks": [
+      { "id": "old-1", "createdAt": 1000, "updatedAt": 2000, "deviceId": "old-phone", "title": "مهمة قديمة", "column": "focus", "day": "2026-12-30", "customField": "يبقى كما هو" },
+      { "id": "old-deleted", "createdAt": 1000, "updatedAt": 3000, "deviceId": "old-phone", "title": "محذوفة", "column": "ready", "deletedAt": 3000 }
+    ],
+    "days": [
+      { "id": "day:2026-12-30", "dayKey": "2026-12-30", "createdAt": 1500, "updatedAt": 1500, "energy": 4, "note": "ملاحظة قديمة" }
+    ]
+  }
+}

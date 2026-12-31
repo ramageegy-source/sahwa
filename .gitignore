@@ -1,0 +1,9 @@
+# البيانات الشخصية لا تُنشر أبدًا
+private/
+seed-*.json
+sahwa-backup-*
+!tests/fixtures/*
+
+node_modules/
+.DS_Store
+tests/e2e/shots/
